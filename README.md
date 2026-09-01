@@ -1,29 +1,17 @@
-# CPGC-Project
+# ADFNet-Project
 
-This repository provides the official implementation of **CPGC**, a few-shot prototype-based segmentation framework designed for aeroengine borescope damage inspection and other industrial defect scenarios under extremely limited supervision.
+This repository provides the official implementation of **ADFNet: An Asymmetric Decoupled Fusion Network for Lightweight RGB-T UAV Wildfire Segmentation**.
 
-CPGC addresses two key challenges commonly observed in few-shot segmentation: **evidence collapse** in prototype matching and **geometric instability** in predicted masks. To this end, the framework integrates two core components:
+ADFNet is designed for efficient RGB-T wildfire segmentation in UAV-based monitoring scenarios. It exploits the complementary characteristics of visible and thermal imagery while reducing unreliable cross-modal interference and preserving discriminative information for small and challenging fire regions.
 
-* **Complementary Evidence Prototype Matching (CEPM)**, which explicitly models multiple complementary prototypes to capture diverse but semantically consistent discriminative cues from limited support samples.
-* **Global Geometric Evolution (GGE)**, which introduces differentiable geometric refinement to enforce boundary continuity and region closure, improving structural reliability of segmentation results.
-
-By jointly modeling complementary evidence and global geometric priors in an end-to-end manner, CPGC enables robust and complete segmentation of unseen damage categories without requiring additional training or fine-tuning.
+The framework follows a lightweight asymmetric fusion strategy and incorporates feature interaction, hierarchical refinement, and training-time regularization to achieve a favorable balance between segmentation accuracy and computational efficiency. It is intended for resource-constrained UAV platforms and challenging day-and-night wildfire environments.
 
 ---
 
 ## Repository Status
 
 ⚠️ **Note:** The corresponding paper is currently under review and has not yet been formally published.
-To comply with publication policies, **this repository currently releases only the source code for the two core modules:**
 
-* `CEPM/`: Complementary Evidence Prototype Matching
-* `GGE/`: Global Geometric Evolution
-
-The remaining components, including the full training pipeline, dataset preprocessing, and evaluation scripts, will be released after the paper is officially accepted.
+At this stage, **only the core implementation of ADFNet is provided**, the complete training and evaluation pipeline, data preparation tools, configuration files, and additional implementation details will be released after the paper is officially accepted.
 
 ---
-
-## Citation
-
-If you find this work useful, please consider citing our paper once it becomes available.
-Citation information will be updated upon publication.
